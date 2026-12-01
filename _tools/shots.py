@@ -1,5 +1,5 @@
 import sys, os
-sys.path.insert(0, "/home/claude/gen")
+sys.path.insert(0, "/home/claude/previews/_tools")
 from data import BUSINESSES
 from playwright.sync_api import sync_playwright
 os.makedirs("/home/claude/shots", exist_ok=True)
