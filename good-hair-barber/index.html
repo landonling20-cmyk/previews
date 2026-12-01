@@ -40,6 +40,7 @@ section{padding:88px 0}
 .svc:hover{transform:translateY(-3px);border-color:var(--accent)}
 .svc .num{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.1em;margin-bottom:14px}
 .svc h3{font-size:22px;margin-bottom:8px}.svc p{color:var(--muted);font-size:14px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.review{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}.review q{font-size:18px;font-weight:500;quotes:'\201C' '\201D'}.src{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.src .stars{color:var(--accent);letter-spacing:2px}
 .light{background:var(--paper);color:#1b1b1b}.light .sec-head p,.light .muted{color:#5b5b5b}
 .visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .panel{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:18px;padding:32px;color:#1b1b1b}
@@ -55,7 +56,7 @@ section{padding:88px 0}
 footer{padding:32px 0;color:var(--muted);font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .mobile-cta{display:none}
 h1,h2,h3,.brand{font-weight:400!important}
-@media (max-width:900px){nav{display:none}.hero .wrap,.visit .wrap{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}section{padding:64px 0}}
+@media (max-width:900px){nav{display:none}.hero .wrap,.visit .wrap{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}section{padding:64px 0}.reviews{grid-template-columns:1fr}}
 @media (max-width:560px){.services{grid-template-columns:1fr}header .btn{display:none}.hero{padding:56px 0 64px}
 .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.4);padding:15px}footer{padding-bottom:90px}}
 </style>
@@ -80,6 +81,7 @@ h1,h2,h3,.brand{font-weight:400!important}
 <div class="sec-head"><h2>Services</h2><p>Questions or special requests? Reach out — we're happy to help.</p></div>
 <div class="services"><div class="svc"><div class="num">01</div><h3>Haircuts</h3><p>Clean, sharp and consistent.</p></div><div class="svc"><div class="num">02</div><h3>Fades</h3><p>Blended just right.</p></div><div class="svc"><div class="num">03</div><h3>Line ups</h3><p>Crisp edges.</p></div><div class="svc"><div class="num">04</div><h3>Beard trims</h3><p>Finish the look.</p></div></div>
 </div></section>
+
 <section class="light visit" id="visit"><div class="wrap">
 <div class="panel"><h3>Contact</h3>
 <p class="line"><span>Where</span><b>1803 Benning Road NE, Washington, DC 20002</b></p>

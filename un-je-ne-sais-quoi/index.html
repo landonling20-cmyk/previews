@@ -40,6 +40,7 @@ section{padding:88px 0}
 .svc:hover{transform:translateY(-3px);border-color:var(--accent)}
 .svc .num{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.1em;margin-bottom:14px}
 .svc h3{font-size:22px;margin-bottom:8px}.svc p{color:var(--muted);font-size:14px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.review{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}.review q{font-size:18px;font-weight:500;quotes:'\201C' '\201D'}.src{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.src .stars{color:var(--accent);letter-spacing:2px}
 .light{background:var(--paper);color:#1b1b1b}.light .sec-head p,.light .muted{color:#5b5b5b}
 .visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .panel{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:18px;padding:32px;color:#1b1b1b}
@@ -55,7 +56,7 @@ section{padding:88px 0}
 footer{padding:32px 0;color:var(--muted);font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .mobile-cta{display:none}
 
-@media (max-width:900px){nav{display:none}.hero .wrap,.visit .wrap{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}section{padding:64px 0}}
+@media (max-width:900px){nav{display:none}.hero .wrap,.visit .wrap{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}section{padding:64px 0}.reviews{grid-template-columns:1fr}}
 @media (max-width:560px){.services{grid-template-columns:1fr}header .btn{display:none}.hero{padding:56px 0 64px}
 .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.4);padding:15px}footer{padding-bottom:90px}}
 </style>
@@ -64,7 +65,7 @@ footer{padding:32px 0;color:var(--muted);font-size:13px}footer .wrap{display:fle
 <div class="concept">Concept design by Next Level Web Co. — a free preview, not Un je ne sais Quoi's official website</div>
 <header><div class="wrap">
 <a href="#" class="brand">Un je ne sais Quoi</a>
-<nav><a href="#services">Stop by for</a><a href="#visit">Hours &amp; contact</a></nav>
+<nav><a href="#services">Stop by for</a><a href=#reviews>Reviews</a><a href="#visit">Hours &amp; contact</a></nav>
 <a class="btn" href="tel:+12027210099">Call (202) 721-0099</a>
 </div></header>
 <section class="hero"><div class="wrap">
@@ -80,6 +81,7 @@ footer{padding:32px 0;color:var(--muted);font-size:13px}footer .wrap{display:fle
 <div class="sec-head"><h2>Stop by for</h2><p>Questions or special requests? Reach out — we're happy to help.</p></div>
 <div class="services"><div class="svc"><div class="num">01</div><h3>Pastries</h3><p>Fresh from the case.</p></div><div class="svc"><div class="num">02</div><h3>Pickup orders</h3><p>Order ahead and skip the wait.</p></div><div class="svc"><div class="num">03</div><h3>Special occasions</h3><p>Ask about larger orders.</p></div><div class="svc"><div class="num">04</div><h3>Coffee breaks</h3><p>A sweet stop in your day.</p></div></div>
 </div></section>
+<section id=reviews><div class=wrap><div class=sec-head><h2>What customers say</h2><p>From Un je ne sais Quoi's Google reviews.</p></div><div class=reviews><div class=review><q>Best pastry in DC, truly high quality.</q><div class=src><span>Google review</span></div></div><div class=review><q>The best canelle I have had to date.</q><div class=src><span>Google review</span></div></div><div class=review><q>The real stunner was the pistachio Paris brest! Scrumptious.</q><div class=src><span>Google review</span></div></div></div></div></section>
 <section class="light visit" id="visit"><div class="wrap">
 <div class="panel"><h3>Contact</h3>
 <p class="line"><span>Where</span><b>1361 Connecticut Ave NW, Washington, DC 20036</b></p>
