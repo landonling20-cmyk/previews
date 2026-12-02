@@ -25,6 +25,7 @@ def page(b):
     hours = "".join(f'<tr{" class=closed" if v=="Closed" else ""}><td>{e(k)}</td><td>{e(v)}</td></tr>' for k, v in b["hours"])
     revs = REVIEWS.get(b["slug"])
     review_sec = ("<section id=reviews><div class=wrap><div class=sec-head><h2>What customers say</h2><p>From " + name + "'s Google reviews.</p></div><div class=reviews>" + "".join(f'<div class=review><q>{e(r)}</q><div class=src><span>Google review</span></div></div>' for r in revs) + "</div></div></section>") if revs else ""
+    email_line = f'<p class="line"><span>Email</span><a href="mailto:{b["email"]}">{e(b["email"])}</a></p>' if b.get("email") else ""
     phone_line = f'<p class="line"><span>Phone</span><a href="{tel(phone)}">{e(phone)}</a></p>' if phone else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -114,7 +115,7 @@ footer{{padding:32px 0;color:var(--muted);font-size:13px}}footer .wrap{{display:
 <div class="panel"><h3>Contact</h3>
 <p class="line"><span>Where</span><b>{e(b["address"])}</b></p>
 {phone_line}
-<p class="line"><span>Email</span><a href="mailto:{b["email"]}">{e(b["email"])}</a></p>
+{email_line}
 <div class="ctas">{contact_btn}</div>
 </div>
 <div class="panel"><h3>Hours</h3><table class="hours">{hours}</table></div>
