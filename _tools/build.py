@@ -13,6 +13,7 @@ def page(b):
     ink, accent, paper = b["theme"]
     e = html.escape
     name = e(b["name"])
+    poss = name + ("'" if b["name"].endswith("s") else "'s")
     phone = b.get("phone")
     contact_btn = f'<a class="btn" href="{b["cta_href"]}">{e(b["cta"])}</a>'
     head_btn = (f'<a class="btn" href="{tel(phone)}">Call {e(phone)}</a>' if phone
@@ -91,7 +92,7 @@ footer{{padding:32px 0;color:var(--muted);font-size:13px}}footer .wrap{{display:
 </style>
 </head>
 <body>
-<div class="concept">Concept design by Next Level Web Co. — a free preview, not {name}'s official website</div>
+<div class="concept">Concept design by Next Level Web Co. — a free preview, not {poss} official website</div>
 <header><div class="wrap">
 <a href="#" class="brand">{name}</a>
 <nav><a href="#services">{e(b["services_title"])}</a>{"<a href=#reviews>Reviews</a>" if revs else ""}<a href="#visit">Hours &amp; contact</a></nav>
