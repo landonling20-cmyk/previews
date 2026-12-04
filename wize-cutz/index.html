@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Wize Cutz — Concept Homepage by Next Level Web Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101820;--accent:#4fb3d9;--paper:#eef4f7;--line:rgba(255,255,255,.12);--muted:rgba(255,255,255,.66)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--ink);color:#fff;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.brand{font-family:'Archivo Black',Arial Black,sans-serif;line-height:1.08;letter-spacing:-.01em;font-weight:400}
+.concept{background:var(--accent);color:#111;font-size:13px;font-weight:600;text-align:center;padding:7px 12px}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--ink) 93%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-size:24px;font-weight:700}
+nav{display:flex;gap:26px;font-size:14px;color:var(--muted)}nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#111;font-weight:700;padding:12px 20px;border-radius:999px;font-size:15px;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:#fff;border:1.5px solid var(--line)}
+.hero{padding:88px 0 96px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 85% 15%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 55%),var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;margin-bottom:18px}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--accent)}
+.hero h1{font-size:clamp(42px,6vw,72px);font-weight:700;margin-bottom:22px}.hero h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:18px;color:var(--muted);max-width:540px;margin-bottom:32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.card{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:18px;padding:30px}
+.card h3{font-size:22px;margin-bottom:18px}
+.facts{display:grid;gap:16px}.fact{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.fact b{display:block}.fact span{color:var(--muted);font-size:14px}
+.dot{flex:none;width:30px;height:30px;border-radius:50%;background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent);display:grid;place-items:center;font-weight:700;font-size:14px}
+section{padding:88px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(32px,4.2vw,48px)}.sec-head p{color:var(--muted);max-width:420px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:26px 24px;transition:transform .15s,border-color .15s}
+.svc:hover{transform:translateY(-3px);border-color:var(--accent)}
+.svc .num{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.1em;margin-bottom:14px}
+.svc h3{font-size:22px;margin-bottom:8px}.svc p{color:var(--muted);font-size:14px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.review{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}.review q{font-size:18px;font-weight:500;quotes:'\201C' '\201D'}.src{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.src .stars{color:var(--accent);letter-spacing:2px}
+.light{background:var(--paper);color:#1b1b1b}.light .sec-head p,.light .muted{color:#5b5b5b}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:18px;padding:32px;color:#1b1b1b}
+.panel h3{font-size:26px;margin-bottom:18px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}.hours td{padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.hours td:last-child{text-align:right;color:#555}.hours tr.closed td:last-child{color:#c0392b}
+.line{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08);font-size:15px}
+.line span{color:#777}.line a,.line b{text-align:right;font-weight:600;word-break:break-word}
+.panel .ctas{margin-top:24px}.panel .btn.ghost{color:#1b1b1b;border-color:rgba(0,0,0,.15)}
+.cta-band{background:var(--accent);color:#111;padding:56px 0}
+.cta-band .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta-band h2{font-size:clamp(28px,3.6vw,42px)}.cta-band .btn{background:#111;color:#fff}
+footer{padding:32px 0;color:var(--muted);font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mobile-cta{display:none}
+h1,h2,h3,.brand{font-weight:400!important}
+@media (max-width:900px){nav{display:none}.hero .wrap,.visit .wrap{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}section{padding:64px 0}.reviews{grid-template-columns:1fr}}
+@media (max-width:560px){.services{grid-template-columns:1fr}header .btn{display:none}.hero{padding:56px 0 64px}
+.mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.4);padding:15px}footer{padding-bottom:90px}}
+</style>
+</head>
+<body>
+<div class="concept">Concept design by Next Level Web Co. — a free preview, not Wize Cutz's official website</div>
+<header><div class="wrap">
+<a href="#" class="brand">Wize Cutz</a>
+<nav><a href="#services">Services</a><a href="#visit">Hours &amp; contact</a></nav>
+<a class="btn" href="tel:+14436944479">Call (443) 694-4479</a>
+</div></header>
+<section class="hero"><div class="wrap">
+<div>
+<div class="eyebrow">Barbershop · Glen Burnie, MD</div>
+<h1>Clean cuts, <em>safe & sanitary</em>.</h1>
+<p class="lead">Ricky Thee Barber at his new Crain Highway location — haircuts, fades and full facials, with a free consultation for scalp micropigmentation.</p>
+<div class="ctas"><a class="btn" href="tel:+14436944479">Book a cut</a><a class="btn ghost" href="#services">Services</a></div>
+</div>
+<div class="card"><h3>Why Wize Cutz</h3><div class="facts"><div class="fact"><div class="dot">✓</div><div><b>New location</b><span>1916 Crain Hwy S., Glen Burnie</span></div></div><div class="fact"><div class="dot">✓</div><div><b>Senior rate</b><span>$40 cuts for ages 60+</span></div></div><div class="fact"><div class="dot">✓</div><div><b>Free SMP consultation</b><span>Scalp micropigmentation</span></div></div></div></div>
+</div></section>
+<section id="services"><div class="wrap">
+<div class="sec-head"><h2>Services</h2><p>Questions or special requests? Reach out — we're happy to help.</p></div>
+<div class="services"><div class="svc"><div class="num">01</div><h3>First Time Client</h3><p>$60 — consultation, scalp evaluation, haircut and beard trim if needed.</p></div><div class="svc"><div class="num">02</div><h3>Haircut / Fade / Temple Taper</h3><p>$60</p></div><div class="svc"><div class="num">03</div><h3>Senior Haircut (60+)</h3><p>$40</p></div><div class="svc"><div class="num">04</div><h3>Kids Haircut (ages 2–10)</h3><p>$40</p></div><div class="svc"><div class="num">05</div><h3>Full Facial</h3><p>$60 — wash, massage, exfoliation and hydrating mask.</p></div><div class="svc"><div class="num">06</div><h3>Scalp Micropigmentation</h3><p>Free consultation</p></div></div>
+</div></section>
+
+<section class="light visit" id="visit"><div class="wrap">
+<div class="panel"><h3>Contact</h3>
+<p class="line"><span>Where</span><b>1916 Crain Hwy S., Suite 15 &amp; 16, Glen Burnie, MD 21061</b></p>
+<p class="line"><span>Phone</span><a href="tel:+14436944479">(443) 694-4479</a></p>
+<p class="line"><span>Email</span><a href="mailto:ricardo.wize20@gmail.com">ricardo.wize20@gmail.com</a></p>
+<div class="ctas"><a class="btn" href="tel:+14436944479">Book a cut</a></div>
+</div>
+<div class="panel"><h3>Hours</h3><table class="hours"><tr><td>Tuesday</td><td>10 AM – 12 PM, 1:30 – 4 PM</td></tr><tr><td>Wednesday</td><td>10 AM – 12 PM, 1:30 – 5 PM</td></tr><tr><td>Thursday – Friday</td><td>10 AM – 12 PM, 2 – 7 PM</td></tr><tr><td>Saturday</td><td>10 AM – 12 PM, 1:30 – 4 PM</td></tr><tr class=closed><td>Sunday – Monday</td><td>Closed</td></tr></table></div>
+</div></section>
+<div class="cta-band"><div class="wrap"><h2>Ready when you are.</h2><a class="btn" href="tel:+14436944479">Book a cut</a></div></div>
+<footer><div class="wrap"><span>© Wize Cutz · 1916 Crain Hwy S., Suite 15 &amp; 16, Glen Burnie, MD 21061</span><span>Concept design by Next Level Web Co.</span></div></footer>
+<a class="btn mobile-cta" href="tel:+14436944479">Call (443) 694-4479</a>
+</body>
+</html>
